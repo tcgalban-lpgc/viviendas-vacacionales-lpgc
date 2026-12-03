@@ -2,7 +2,7 @@
 
 End-to-end geospatial and Business Intelligence project analyzing the spatial distribution, capacity, and urban density of registered holiday rentals (*Viviendas Vacacionales*) across neighborhoods (*barrios*) and districts in **Las Palmas de Gran Canaria (Spain)**, combining **Python (`GeoPandas`)** for spatial ETL and **Power BI Desktop** for interactive visualization.
 
-![Power BI Dashboard - Holiday Rentals Las Palmas de Gran Canaria](dashboard_viviendas_vacacionales_lpgc.png)
+![Power BI Dashboard - Holiday Rentals Las Palmas de Gran Canaria](images/dashboard_01_general.png)
 
 ## Project Objectives
 * Quantify the total supply and bed capacity of registered holiday rentals across the municipality of Las Palmas de Gran Canaria.
