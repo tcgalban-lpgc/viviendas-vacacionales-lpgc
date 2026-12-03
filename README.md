@@ -48,5 +48,5 @@ Because `.pbix` files cannot be rendered interactively on GitHub, the views belo
 
 | Neighborhood Filter: *Santa Catalina – Canteras* | District Cross-Filter: *Centro* |
 | :---: | :---: |
-| ![Filter Santa Catalina Canteras](images/dashboard_02_canteras.png) | ![Filter Centro District](images/dashboard_03_distrito.png) |
+| ![Filter Santa Catalina Canteras](images/dashboard_02_canteras.png) | ![Filter Centro District](images/dashboard_3_distrito.png) |
 
