@@ -1,0 +1,123 @@
+﻿OBJECTID;NUCL_CO_ID;Barrio;DIST_CO_ID;Distrito;area_km2
+1;1;Cuesta Ramon;1;Vegueta, Cono Sur y Tafira;0.0683373682324768
+2;2;Jinamar;1;Vegueta, Cono Sur y Tafira;1.4447742364496325
+3;3;Llano De Las Nieves;1;Vegueta, Cono Sur y Tafira;0.7356019746959443
+4;4;Llanos De La Barrera;1;Vegueta, Cono Sur y Tafira;0.28865443565504706
+5;6;Marzagan;1;Vegueta, Cono Sur y Tafira;0.2092928867739465
+6;7;Mercalaspalmas;1;Vegueta, Cono Sur y Tafira;0.5746952233803964
+7;8;Montequemado;1;Vegueta, Cono Sur y Tafira;0.49050900989452434
+8;4;El Fondillo;1;Vegueta, Cono Sur y Tafira;0.05667506258855111
+9;5;Lomo Blanco;1;Vegueta, Cono Sur y Tafira;0.37935484502448213
+10;6;Lomo Verdejo;1;Vegueta, Cono Sur y Tafira;0.03413585864652087
+11;8;Pico Viento;1;Vegueta, Cono Sur y Tafira;0.0827385048998998
+12;9;El Secadero;1;Vegueta, Cono Sur y Tafira;0.17725681429368192
+13;10;Tafira Alta;1;Vegueta, Cono Sur y Tafira;1.2413837168948536
+14;11;Tafira Baja;1;Vegueta, Cono Sur y Tafira;0.8158254703016459
+15;1;La Montañeta;1;Vegueta, Cono Sur y Tafira;0.27124805793740253
+16;3;San Fco. De Paula;1;Vegueta, Cono Sur y Tafira;0.4089655562724211
+17;99;Diseminado;1;Vegueta, Cono Sur y Tafira;2.3671797000540873
+18;11;Casablanca I;1;Vegueta, Cono Sur y Tafira;0.5638011895870122
+19;1;La Data;1;Vegueta, Cono Sur y Tafira;0.10652427852932597
+20;99;Diseminado;1;Vegueta, Cono Sur y Tafira;4.643451577327744
+21;5;Lomo Del Sabinal;1;Vegueta, Cono Sur y Tafira;0.24848030545294517
+22;9;Sta. Margarita;1;Vegueta, Cono Sur y Tafira;0.13497768573064478
+23;7;Monte Luz;1;Vegueta, Cono Sur y Tafira;0.12371025996503623
+24;12;Zurbaran;1;Vegueta, Cono Sur y Tafira;0.1430675755698009
+25;99;Diseminado;1;Vegueta, Cono Sur y Tafira;6.61509204708064
+26;2;Salto Del Negro;1;Vegueta, Cono Sur y Tafira;0.5168298031981331
+27;3;La Cantera;1;Vegueta, Cono Sur y Tafira;0.13119589868070167
+28;4;Casa Ayala;5;Tamaraceite - San Lorenzo - Tenoya;0.1698493200228182
+29;6;Costa Ayala;5;Tamaraceite - San Lorenzo - Tenoya;0.14496157446262536
+30;99;Diseminado;5;Tamaraceite - San Lorenzo - Tenoya;6.141707644013187
+31;2;Cruz Del Ovejero;5;Tamaraceite - San Lorenzo - Tenoya;0.1200852622590707
+32;3;La Galera;5;Tamaraceite - San Lorenzo - Tenoya;0.0923243388164532
+33;6;Las Majadillas;5;Tamaraceite - San Lorenzo - Tenoya;0.19520639113665658
+34;2;Tenoya;5;Tamaraceite - San Lorenzo - Tenoya;0.4316626979218943
+35;99;Diseminado;5;Tamaraceite - San Lorenzo - Tenoya;3.1470623613745876
+36;3;Dragonal Alto;5;Tamaraceite - San Lorenzo - Tenoya;0.1591413456724141
+37;45;Chumberas;4;Ciudad Alta;0.14167050965884975
+38;47;Schamann;4;Ciudad Alta;0.5534050004614766
+39;36;La Paterna;2;Centro;0.4618329753137933
+40;35;Cuevas Torres;4;Ciudad Alta;0.11124227272372346
+41;16;Tres Palmas;1;Vegueta, Cono Sur y Tafira;0.10357288558999976
+42;18;Zarate;1;Vegueta, Cono Sur y Tafira;0.48629786409222975
+43;30;El Batan;1;Vegueta, Cono Sur y Tafira;0.3072317126556727
+44;19;Canalejas;2;Centro;0.3875799130955307
+45;22;Fincas Unidas;2;Centro;0.14335779013928243
+46;23;Lugo;2;Centro;0.287317480749944
+47;27;Santa Catalina - Canteras;3;Isleta - Puerto - Guanarteme;1.179196378375954
+48;29;La Isleta;2;Centro;10.584401621469878
+49;28;Guanarteme;3;Isleta - Puerto - Guanarteme;1.732397675059313
+50;2;Los Hoyos;1;Vegueta, Cono Sur y Tafira;0.5498016756499613
+51;3;Lomo De Enmedio;1;Vegueta, Cono Sur y Tafira;0.03710590527762436
+52;15;San Cristobal;1;Vegueta, Cono Sur y Tafira;0.4115267516186831
+53;17;Vega De San Jose;1;Vegueta, Cono Sur y Tafira;0.6482762774905435
+54;25;Vegueta;1;Vegueta, Cono Sur y Tafira;0.5064589392729901
+55;24;Triana;2;Centro;0.5459340953921431
+56;20;Ciudad Jardin;2;Centro;0.8576363960566709
+57;21;Ciudad Del Mar;2;Centro;0.3131882080208146
+58;31;San Juan - San Jose;1;Vegueta, Cono Sur y Tafira;0.5560415128929339
+59;32;San Francisco - San Nicolas;2;Centro;0.322595249988116
+60;33;San Roque;1;Vegueta, Cono Sur y Tafira;0.19059132425026382
+61;99;Diseminado;1;Vegueta, Cono Sur y Tafira;1.423028795903468
+62;12;Hoya De La Plata;1;Vegueta, Cono Sur y Tafira;0.6622456442615622
+63;99;Diseminado;1;Vegueta, Cono Sur y Tafira;2.457530678496457
+64;1;La Calzada;1;Vegueta, Cono Sur y Tafira;0.20970388337395687
+65;2;Campus Universitario;1;Vegueta, Cono Sur y Tafira;0.9177135500957515
+66;3;Cañada Honda;5;Tamaraceite - San Lorenzo - Tenoya;0.4122527238852087
+67;5;La Cazuela;5;Tamaraceite - San Lorenzo - Tenoya;0.3011173369599047
+68;7;Ladera Alta;5;Tamaraceite - San Lorenzo - Tenoya;0.31506552234725804
+69;1;Ciudad Del Campo;5;Tamaraceite - San Lorenzo - Tenoya;0.5150202749674151
+70;4;Isla Perdida;5;Tamaraceite - San Lorenzo - Tenoya;0.25252546030725775
+71;5;Lomo Los Frailes;5;Tamaraceite - San Lorenzo - Tenoya;0.3083954184540895
+72;7;Las Perreras;5;Tamaraceite - San Lorenzo - Tenoya;0.18132387135538008
+73;8;Piletas;5;Tamaraceite - San Lorenzo - Tenoya;0.11000756945092872
+74;9;La Suerte;5;Tamaraceite - San Lorenzo - Tenoya;0.13563217757582463
+75;10;Tamaraceite;5;Tamaraceite - San Lorenzo - Tenoya;1.6306558231417132
+76;99;Diseminado;5;Tamaraceite - San Lorenzo - Tenoya;1.569063124732216
+77;1;Las Mesas;5;Tamaraceite - San Lorenzo - Tenoya;0.5753923576907629
+78;3;El Toscon;5;Tamaraceite - San Lorenzo - Tenoya;0.31806669072398164
+79;1;Almatriche Alto;5;Tamaraceite - San Lorenzo - Tenoya;0.300579059468249
+80;2;Almatriche Bajo;5;Tamaraceite - San Lorenzo - Tenoya;0.3926821665384513
+81;38;Lomo Apolinaro;2;Centro;0.26226861192486334
+82;39;Miller;2;Centro;0.313408816313252
+83;40;Miller Industrial;2;Centro;0.3434292069282458
+84;41;Las Rehoyas;4;Ciudad Alta;0.6262487343637166
+85;46;San Antonio;4;Ciudad Alta;0.2130055141694515
+86;42;Altavista;4;Ciudad Alta;0.12259805875241873
+87;43;Don Zoilo;4;Ciudad Alta;0.18116996948755615
+88;44;Escaleritas;4;Ciudad Alta;1.3365105961316979
+89;51;La Minilla;4;Ciudad Alta;0.48550990645359043
+90;34;Casablanca Iii;2;Centro;0.7933982591849502
+91;37;Los Tarahales;4;Ciudad Alta;0.27126111052093443
+92;48;El Cardon;4;Ciudad Alta;0.20580714847136292
+93;49;Diaz Casanova;4;Ciudad Alta;0.4289073306751162
+94;50;La Feria;4;Ciudad Alta;0.8570476700110895
+95;52;San Lazaro;4;Ciudad Alta;1.5335099763608375
+96;13;El Lasso;1;Vegueta, Cono Sur y Tafira;0.559641736023365
+97;14;Pedro Hidalgo;1;Vegueta, Cono Sur y Tafira;0.885272755754644
+98;26;Alcaravaneras;2;Centro;0.4009131797026071
+99;53;Las Torres;4;Ciudad Alta;1.136375130757762
+100;54;Las Torres Industriales;4;Ciudad Alta;0.5635413110958358
+101;1;La Cruz;5;Tamaraceite - San Lorenzo - Tenoya;0.058409316836793616
+102;3;Llanos De Mª Rivera;5;Tamaraceite - San Lorenzo - Tenoya;0.09359076804398903
+103;6;La Milagrosa;5;Tamaraceite - San Lorenzo - Tenoya;0.1454841763773961
+104;10;El Roman;5;Tamaraceite - San Lorenzo - Tenoya;0.12777139657210684
+105;14;Siete Puertas;5;Tamaraceite - San Lorenzo - Tenoya;0.3847581203522522
+106;99;Diseminado;5;Tamaraceite - San Lorenzo - Tenoya;15.872446705977033
+107;1;Cuevas Blancas;5;Tamaraceite - San Lorenzo - Tenoya;0.09170938013594983
+108;2;Los Giles;5;Tamaraceite - San Lorenzo - Tenoya;0.2189078753112211
+109;4;Dragonal Bajo;5;Tamaraceite - San Lorenzo - Tenoya;0.2926626974320494
+110;5;Hoya Andrea;5;Tamaraceite - San Lorenzo - Tenoya;0.34047265407008354
+111;6;El Zardo;5;Tamaraceite - San Lorenzo - Tenoya;0.23155359936963021
+112;99;Diseminado;5;Tamaraceite - San Lorenzo - Tenoya;3.2174672352266662
+113;2;Las Cuevas;5;Tamaraceite - San Lorenzo - Tenoya;0.1016913512455429
+114;4;Lomo Corcobado;5;Tamaraceite - San Lorenzo - Tenoya;0.03789312485011258
+115;5;Masapez;5;Tamaraceite - San Lorenzo - Tenoya;0.09056905099989981
+116;7;La Palma;5;Tamaraceite - San Lorenzo - Tenoya;0.22412486948148794
+117;8;El Pintor;5;Tamaraceite - San Lorenzo - Tenoya;0.3911373990291823
+118;9;Risco Negro;5;Tamaraceite - San Lorenzo - Tenoya;0.06891586154104216
+119;11;El Roque;5;Tamaraceite - San Lorenzo - Tenoya;0.09576616820074631
+120;12;San Jose Del Alamo;5;Tamaraceite - San Lorenzo - Tenoya;0.33052555112512094
+121;13;San Lorenzo;5;Tamaraceite - San Lorenzo - Tenoya;0.751053028335964
+122;55;Rehoyas Altas;4;Ciudad Alta;0.20491314736268185
